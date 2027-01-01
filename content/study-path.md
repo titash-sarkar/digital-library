@@ -18,7 +18,7 @@
 
 - [Papers and research reading lists](papers.md)
 - [Monthly book list](books.md)
-- [Saved articles on memory and Unicode](../information-diet/read-it-later.md#software-engineering)
+- [Saved articles on memory and Unicode](saved.md#software-engineering)
 
 ## Software engineering blogs
 

@@ -18,10 +18,10 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: python3 apps/blog/build.py
+      - run: python3 scripts/build.py
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: state/blog/blog
+          path: dist
   deploy:
     needs: build
     if: github.ref == 'refs/heads/main' && github.event.repository.private == false

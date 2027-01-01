@@ -614,11 +614,20 @@
     "topic": "AI & machine learning",
     "official": [
       {
+        "label": "Complete Skeptic",
+        "url": "https://www.completeskeptic.com/"
+      },
+      {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/diogomda"
       }
     ],
-    "feeds": [],
+    "feeds": [
+      {
+        "label": "Complete Skeptic",
+        "url": "https://www.completeskeptic.com/feed"
+      }
+    ],
     "entries": [
       {
         "title": "TypeSafe AI",

@@ -4,7 +4,7 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
-from paths import APP, CACHE, PEOPLE
+from paths import CONTENT, FEED_CACHE, PEOPLE
 from urllib.parse import urlsplit, urljoin, parse_qs
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
@@ -80,7 +80,7 @@ def parse(raw, url, now):
     return sorted(result, reverse=True)
 
 
-CHANNELS = APP / 'channels.json'
+CHANNELS = CONTENT / 'channels.json'
 
 
 def hosts():
@@ -113,7 +113,7 @@ def fetch_feed(url, pace):
 
 def refresh_cache(sources, channels, *, failed_only=False):
     """Refresh configured URLs and merge results with concurrent card refreshes."""
-    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    cache = json.loads(FEED_CACHE.read_text()) if FEED_CACHE.exists() else {}
     feeds = {url for links in sources.values() for label,url in links if label.startswith('Feed · ')}
     feeds.update(channels.values())
     archives = {url for host,url in channels.items() if host.endswith(' archive')}
@@ -163,20 +163,20 @@ def refresh_cache(sources, channels, *, failed_only=False):
     with ThreadPoolExecutor(6) as pool:
         results = dict(zip(urls, pool.map(poll, urls)))
 
-    CACHE.parent.mkdir(parents=True, exist_ok=True)
-    directory_fd = os.open(CACHE.parent, os.O_RDONLY)
+    FEED_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    directory_fd = os.open(FEED_CACHE.parent, os.O_RDONLY)
     try:
         fcntl.flock(directory_fd, fcntl.LOCK_EX)
-        latest = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+        latest = json.loads(FEED_CACHE.read_text()) if FEED_CACHE.exists() else {}
         for url, result in results.items():
             # A newer card refresh can finish while a full run is still polling.
             current = latest.get(url, {})
             if current != cache.get(url, {}) and current.get('checked', '') > result.get('checked', ''):
                 continue
             latest[url] = result
-        tmp = CACHE.with_suffix('.tmp')
+        tmp = FEED_CACHE.with_suffix('.tmp')
         tmp.write_text(json.dumps(latest, ensure_ascii=False, indent=2)+'\n')
-        tmp.replace(CACHE)
+        tmp.replace(FEED_CACHE)
     finally:
         os.close(directory_fd)
     return len(urls), sum(bool(latest[u].get('failed')) for u in urls)
@@ -185,7 +185,7 @@ def refresh_cache(sources, channels, *, failed_only=False):
 def collect(sources, refresh, channels):
     if refresh:
         refresh_cache(sources, channels)
-    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    cache = json.loads(FEED_CACHE.read_text()) if FEED_CACHE.exists() else {}
     output = {}
     for name, links in sources.items():
         items = {}
@@ -254,7 +254,7 @@ if __name__ == '__main__':
     parser.add_argument('output', type=Path)
     parser.add_argument('--refresh', action='store_true', help='Fetch feeds before exporting')
     args = parser.parse_args()
-    if args.output.resolve() in {CACHE.resolve(), CHANNELS.resolve(), args.directory.resolve(),
+    if args.output.resolve() in {FEED_CACHE.resolve(), CHANNELS.resolve(), args.directory.resolve(),
                                  PEOPLE.resolve(), Path(__file__).resolve()}:
         parser.error('Choose a separate output file')
     rows = list(people(args.directory))

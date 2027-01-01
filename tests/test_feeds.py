@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch, Mock
 from urllib.error import HTTPError
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import feeds
 
 
@@ -18,8 +18,8 @@ class FeedTests(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
-        self.cache = Path(folder.name) / 'state' / 'people-updates.json'
-        for target, value in [('CACHE', self.cache), ('urlopen', Mock()), ('time', Mock(wraps=feeds.time))]:
+        self.cache = Path(folder.name) / 'cache' / 'people-updates.json'
+        for target, value in [('FEED_CACHE', self.cache), ('urlopen', Mock()), ('time', Mock(wraps=feeds.time))]:
             change = patch.object(feeds, target, value)
             change.start()
             self.addCleanup(change.stop)

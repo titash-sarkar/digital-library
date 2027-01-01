@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 from feeds import IST, collect, hosts, people
 
-from paths import PEOPLE, STATE
+from paths import PEOPLE, CACHE_DIR
 
 
 def normalized(text):
@@ -58,7 +58,7 @@ def main():
     selector = parser.add_mutually_exclusive_group(required=True)
     selector.add_argument('--person', action='append')
     selector.add_argument('--all',action='store_true')
-    parser.add_argument('--output',type=Path,default=STATE/'discovery-review.json')
+    parser.add_argument('--output',type=Path,default=CACHE_DIR/'discovery-review.json')
     args = parser.parse_args()
     sources = {name:links for _,name,_,links in people(args.directory)}
     selected = list(sources) if args.all else args.person

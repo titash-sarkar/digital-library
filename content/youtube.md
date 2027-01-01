@@ -21,4 +21,5 @@
 
 ## Programming
 
-- [Neetcode - Blind 75, Neetcode 150](https://neetcode.io/practice)
+- [NeetCode — Blind 75 Solutions](https://www.youtube.com/playlist?list=PLot-Xpze53ldVwtstag2TL4HQhAnC8ATf)
+- [NeetCode — 150 Review](https://www.youtube.com/playlist?list=PLot-Xpze53lfJlNm5S0fq3AmoyugNGqPk)

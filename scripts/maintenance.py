@@ -1,18 +1,16 @@
-"""Run Library maintenance independently of the digest and blog deployment."""
+"""Run Library maintenance and discovery jobs."""
 import argparse
 from datetime import datetime
 import fcntl
 import json
-from pathlib import Path
 import subprocess
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "apps/blog"))
 from feeds import IST, hosts, people, refresh_cache
-from paths import APP, BLOG, CACHE, PAGE, PEOPLE, STATE
+from paths import SCRIPTS, DIST, FEED_CACHE, PEOPLE, CACHE_DIR
 
-REPORT = STATE / 'maintenance.json'
-REVIEW = STATE / 'discovery-review.json'
+REPORT = CACHE_DIR / 'maintenance.json'
+REVIEW = CACHE_DIR / 'discovery-review.json'
 
 
 def read(path):
@@ -28,9 +26,9 @@ def save(report):
 def plan(now, report):
     today = now.date().isoformat()
     jobs = []
-    if report.get('refresh', {}).get('date') != today or not PAGE.exists() or not CACHE.exists():
+    if report.get('refresh', {}).get('date') != today or not FEED_CACHE.exists():
         jobs.append('refresh')
-    elif any(not (BLOG / name).is_file() for name in ('index.html', 'library.json', 'people-updates.json')):
+    elif any(not (DIST / name).is_file() for name in ('index.html', 'library.json', 'people-updates.json')):
         jobs.append('rebuild')
     if now.weekday() == 6 and report.get('discovery', {}).get('date') != today:
         jobs.append('discovery')
@@ -38,7 +36,7 @@ def plan(now, report):
 
 
 def rebuild():
-    subprocess.run([sys.executable, str(APP / 'build.py')], check=True)
+    subprocess.run([sys.executable, str(SCRIPTS / 'build.py')], check=True)
     return dict(status='ok')
 
 
@@ -50,7 +48,7 @@ def refresh():
     if not sources or not urls:
         raise ValueError('Empty People directory or feed configuration')
     checked, _ = refresh_cache(sources, channels)
-    cache = read(CACHE)
+    cache = read(FEED_CACHE)
     failed = sorted(url for url in urls if cache.get(url, {}).get('failed')
                     or not cache.get(url, {}).get('items'))
     if len(failed) == len(urls):
@@ -61,7 +59,7 @@ def refresh():
 
 
 def discovery():
-    result = subprocess.run([sys.executable, str(APP / 'discover.py'), '--all'])
+    result = subprocess.run([sys.executable, str(SCRIPTS / 'discover.py'), '--all'])
     review = read(REVIEW)
     names = {name for _, name, _, _ in people(PEOPLE)}
     count = sum(len(review.get(name, {}).get('candidates', [])) for name in names)
@@ -100,8 +98,8 @@ def main():
     now = datetime.now(IST)
     if not any(vars(args).values()):
         return run(now, 'plan')
-    STATE.mkdir(parents=True, exist_ok=True)
-    with (STATE / 'maintenance.lock').open('a') as lock:
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    with (CACHE_DIR / 'maintenance.lock').open('a') as lock:
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:

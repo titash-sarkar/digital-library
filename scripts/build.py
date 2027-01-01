@@ -1,10 +1,10 @@
-"""Build the standalone Library from Markdown and cached feeds."""
+"""Build the Library site from Markdown and cached feeds."""
 import json
 import argparse
-from blog import export_blog
+from export_site import export_site
 from feeds import collect, people, hosts, refresh_cache
 import re
-from paths import APP, KNOWLEDGE, PEOPLE, PAGE, STATE, THUMBNAILS
+from paths import CONTENT, PEOPLE, CACHE_DIR, THUMBNAILS
 from urllib.parse import quote_plus, urlsplit
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -13,8 +13,7 @@ mode.add_argument('--retry-failed', action='store_true', help='Retry failed or m
 mode.add_argument('--refresh', action='store_true', help='Fetch live feeds before building')
 args = parser.parse_args()
 
-STATE.mkdir(parents=True, exist_ok=True)
-temp = PAGE.with_suffix('.tmp')
+CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
 library = {}
 links = re.compile(r'\[([^\]]+)\]\((https?://[^)]+)\)')
@@ -32,7 +31,7 @@ def add(category, group, title, url='', query=''):
         rows.append([group, title, url, search])
 
 def lines(name):
-    path, = KNOWLEDGE.glob('*/'+name+'.md')
+    path = CONTENT / (name + '.md')
     group = ''
     for line in path.read_text().splitlines():
         if line.startswith('## '):
@@ -41,10 +40,10 @@ def lines(name):
             yield group, re.sub(r'^\s*(?:-|\d+\.) ', '', line).strip()
 
 for file, cat, default in [
-    ('educational-channels','YT channels and Playlists','Video & lectures'), ('courses','Courses',''), ('podcasts','Podcasts','Shows & interviews'),
+    ('youtube','YT channels and Playlists','Video & lectures'), ('courses','Courses',''), ('podcasts','Podcasts','Shows & interviews'),
     ('books','Books','Monthly reading'),
     ('papers','Papers','Research'), ('blogs','Blogs',''),
-    ('read-it-later','Saved',''), ('study-path','Blogs','')]:
+    ('saved','Saved',''), ('study-path','Blogs','')]:
     for group, item in lines(file):
         group = group or default
         if file == 'study-path':
@@ -77,7 +76,7 @@ for topic, name, accounts, found in people(PEOPLE):
     library.setdefault('People', []).append([topic, name, url, False, legacy])
     people_sources[name] = found
 
-finance = (KNOWLEDGE/'information-diet/finance.md').read_text()
+finance = (CONTENT/'finance.md').read_text()
 for row in finance.splitlines():
     if row.startswith('| '):
         for title,url in links.findall(row):
@@ -101,17 +100,9 @@ if args.refresh or args.retry_failed:
 profiles = collect(people_sources, False, channels)
 images = json.loads(THUMBNAILS.read_text()) if THUMBNAILS.exists() else {}
 images = {r[2]:images[r[2]] for rows in library.values() for r in rows if r[2] in images}
-data = json.dumps([library,images,people_sources],ensure_ascii=False).replace('<',r'\u003c')
 for name,links in official.items():
     profiles[name]['official'] = links
-profile_data = json.dumps(profiles,ensure_ascii=False).replace('<',r'\u003c')
-channels = json.dumps(channels).replace('<',r'\u003c')
-refresh_js = (APP/'refresh.js').read_text().replace('/*CHANNELS*/',channels)
-template = (APP/'template.html').read_text()
-init = f'const [data,images,peopleSources]={data};\nconst profiles={profile_data};\n{refresh_js}'
-temp.write_text(template.replace('/*END*/', '').replace('/*INIT*/', init))
-export_blog(template, library, images, people_sources, profiles)
-temp.replace(PAGE)
+export_site(library, images, people_sources, profiles)
 print({k:len(v) for k,v in library.items()})
 if failed:
     raise SystemExit('Library rebuilt with cached results where available. Run again with --retry-failed.')

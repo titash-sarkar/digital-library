@@ -7,7 +7,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
-from paths import PAGE, PEOPLE, THUMBNAILS
+from paths import DIST, PEOPLE, THUMBNAILS
 from portraits import portrait
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -16,8 +16,10 @@ args = parser.parse_args()
 
 urls = set()
 if not args.people_only:
-    text = PAGE.read_text().split('const [data,images,peopleSources]=', 1)[1]
-    library, _, _ = json.JSONDecoder().raw_decode(text)[0]
+    catalog = DIST / 'library.json'
+    if not catalog.is_file():
+        parser.error('Run python3 scripts/build.py first to generate dist/library.json')
+    library = json.loads(catalog.read_text())['data']
     urls = {row[2] for category,rows in library.items() if category!='People' for row in rows if not row[3]}
 meta = re.compile(r'<meta\b[^>]*>', re.I)
 attrs = re.compile(r'([\w:-]+)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))')
