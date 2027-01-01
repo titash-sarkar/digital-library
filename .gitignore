@@ -224,9 +224,8 @@ __marimo__/
 
 # Local reports and reproducible exports
 .DS_Store
-/state/blog/*.tmp
-/state/blog/discovery-review.json
-/state/blog/maintenance.json
-/state/blog/maintenance.lock
-/state/blog/people-export.json
-/state/blog/blog/
+/cache/*.tmp
+/cache/discovery-review.json
+/cache/maintenance.json
+/cache/maintenance.lock
+/cache/people-export.json

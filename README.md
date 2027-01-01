@@ -1,19 +1,37 @@
-# digital-library
+# My Digital Library
 
-Personal reading, learning and discovery library. The repository owns the data, the web interface and feed maintenance. It runs independently with Python 3.9+ on macOS or Linux and uses the standard library.
-
-## Sources
-
-Edit [information-diet](knowledge/information-diet/) for People, podcasts, channels, blogs, finance sources and saved items. Edit [learning](knowledge/learning/) for books, courses, papers and study paths. The [People directory](knowledge/information-diet/people.json) includes official profiles, feeds and curated appearances. The Daily Digest reads the committed sources from this repository's main branch. Treat the paths under knowledge/ as the reader interface.
+A personal reading and learning library built with Python 3.9+ and the standard library on macOS or Linux.
 
 ## Build and preview
 
-Run `python3 apps/blog/build.py` to rebuild [the standalone page](state/blog/index.html) and generate a three-file site under `state/blog/blog/`. Run `python3 apps/blog/serve.py` and open [the local Library](http://127.0.0.1:8765/) or [the static preview](http://127.0.0.1:8765/blog/). No deployment is required.
+From the repository root, run
+
+```sh
+python3 scripts/build.py
+python3 scripts/serve.py
+```
+
+Open [the library](http://127.0.0.1:8765/) for local feed refresh or [the static preview](http://127.0.0.1:8765/blog/) for GitHub Pages behavior. Both serve the same files over HTTP. Rebuild after editing content or source files.
+
+## Repository layout
+
+| Directory | Purpose |
+| --- | --- |
+| [content/](content/) | Edit the Markdown collections, [people](content/people.json) and [shared channels](content/channels.json). |
+| [cache/](cache/) | Stored feed results and external thumbnail URLs for offline builds. Local reports and discovery reviews are ignored. |
+| [src/](src/) | Edit the HTML, CSS and JavaScript here. The build embeds the CSS and JavaScript into the page. |
+| [scripts/](scripts/) | Build, preview, refresh feeds and discover new links. |
+| [tests/](tests/) | Offline tests for feeds, maintenance and publication. |
+| `dist/` | Generated site. GitHub Actions builds and publishes this directory on pushes to main. |
 
 ## Maintenance
 
-Run `python3 maintenance/library.py` to preview due work. An external daily trigger can run `python3 maintenance/library.py --scheduled` from a trusted checkout. See [maintenance and deployment](apps/blog/README.md) for feed recovery, portrait credits and private discovery results.
+Run `python3 scripts/maintenance.py` to preview due work. A daily external trigger can run `python3 scripts/maintenance.py --scheduled`. See the [maintenance guide](scripts/README.md) for feed recovery, thumbnail URLs and discovery.
 
 ## Tests
 
-Run `python3 -B -m unittest discover -s apps/blog/tests` and `python3 -B -m unittest discover -s maintenance/tests`.
+Run `python3 -B -m unittest discover -s tests`.
+
+## Migration for external readers
+
+Readers such as the Daily Digest should use `content/` for files formerly under `knowledge/information-diet/` and `knowledge/learning/`. The two renamed files are [youtube.md](content/youtube.md) (formerly `educational-channels.md`) and [saved.md](content/saved.md) (formerly `read-it-later.md`). Scheduled jobs that called `maintenance/library.py` should use `scripts/maintenance.py` with the same arguments.

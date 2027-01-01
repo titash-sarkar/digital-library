@@ -20058,5 +20058,35 @@
         "https://arxiv.org/abs/2611.35007v1"
       ]
     ]
+  },
+  "https://www.completeskeptic.com/feed": {
+    "checked": "2027-01-01T20:22:44.934395+05:30",
+    "items": [
+      [
+        "2026-09-11T22:29:33+05:30",
+        "Lies, Damned Lies, and Benchmarks",
+        "https://www.completeskeptic.com/p/lies-damned-lies-and-benchmarks"
+      ],
+      [
+        "2026-09-10T22:32:01+05:30",
+        "The Bitterest Lesson",
+        "https://www.completeskeptic.com/p/the-bitterest-lesson"
+      ],
+      [
+        "2026-09-09T22:52:05+05:30",
+        "(KV) Cache Rules Everything Around Me",
+        "https://www.completeskeptic.com/p/kv-cache-rules-everything-around"
+      ],
+      [
+        "2026-07-24T08:53:16+05:30",
+        "Is it even possible for the Chinese Labs to distill US models?",
+        "https://www.completeskeptic.com/p/is-it-even-possible-for-the-chinese"
+      ],
+      [
+        "2026-07-04T10:52:37+05:30",
+        "Scaling Laws, Honestly",
+        "https://www.completeskeptic.com/p/scaling-laws-honestly"
+      ]
+    ]
   }
 }

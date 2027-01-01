@@ -5,10 +5,10 @@ Save one-off links here, newest first. A URL is enough. The daily brief rotates 
 ## Bookmarks
 
 - [HackerTube](https://hackertube.org) — Hacker News-recommended talks and videos.
-
 - [The Bitter Lesson — Rich Sutton](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
-- [How many GPUs does reinforcement learning take? Sizing an RL run](https://www.youtube.com/watch?v=eAQ5M44b4lw&t=183s) — Starts at 3:03.
 - [The Last Economy](https://ii.inc/the-last-economy)
+- [The Illustrated Transformer — Jay Alammar](https://jalammar.github.io/illustrated-transformer/)
+- [How many GPUs does reinforcement learning take? Sizing an RL run](https://www.youtube.com/watch?v=eAQ5M44b4lw&t=183s) — Starts at 3:03.
 
 ## Software engineering
 

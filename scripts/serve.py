@@ -1,20 +1,19 @@
-"""Serve only Fieldnotes and its per-person refresh endpoint on loopback."""
+"""Serve only My Digital Library and its per-person refresh endpoint on loopback."""
 import json
+import subprocess
+import sys
 from http.server import BaseHTTPRequestHandler, HTTPServer
-from paths import BLOG, CACHE, PAGE, PEOPLE
+from paths import SCRIPTS, DIST, FEED_CACHE, PEOPLE
 from feeds import collect, hosts, people
 
 ADDRESS = '127.0.0.1:8765'
 PAGES = {
-    '/': PAGE,
-    '/index.html': PAGE,
-    '/library.html': PAGE,
-    '/library/index.html': PAGE,
-    '/blog/': BLOG / 'index.html',
-    '/blog/index.html': BLOG / 'index.html',
-    '/blog/library.json': BLOG / 'library.json',
-    '/blog/people-updates.json': BLOG / 'people-updates.json',
+    prefix + name: DIST / name
+    for prefix in ('/', '/library/', '/blog/')
+    for name in ('index.html', 'library.json', 'people-updates.json')
 }
+for alias in ('/', '/library.html', '/library/', '/blog/'):
+    PAGES[alias] = DIST / 'index.html'
 
 
 class Library(BaseHTTPRequestHandler):
@@ -27,7 +26,7 @@ class Library(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
-        page = PAGES.get(self.path)
+        page = PAGES.get(self.path.split('?', 1)[0])
         if self.headers.get('Host') != ADDRESS or not page or not page.is_file():
             return self.send_error(404)
         self.send(page.read_bytes(), 'application/json' if page.suffix == '.json' else 'text/html')
@@ -46,7 +45,9 @@ class Library(BaseHTTPRequestHandler):
             return self.send_error(404)
         channels = hosts()
         profile = collect(sources, True, channels)[name]
-        cache = json.loads(CACHE.read_text())
+        # Keep the shared site up to date on reload after a local feed refresh.
+        subprocess.run([sys.executable, str(SCRIPTS / 'build.py')], check=True)
+        cache = json.loads(FEED_CACHE.read_text())
         urls = set(channels.values()) | {u for label,u in sources[name] if label.startswith('Feed · ')}
         profile['total'] = len(urls)
         profile['ok'] = sum(not cache[u].get('failed') for u in urls)
