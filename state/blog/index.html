@@ -80,7 +80,7 @@ footer{border-top:1px solid #ddd;margin-top:36px;padding-top:16px}
 .badge{max-width:94%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
 .person{border:1px solid #ddd;border-radius:15px;padding:18px;background:#fafafa}
 .person .info{padding:0 26px 0 0;align-items:center}
-.person .avatar{width:64px;height:64px;position:relative;overflow:hidden;background:#dfeae9;color:#234644;font-size:18px}
+.person .avatar{display:grid;width:64px;height:64px;position:relative;overflow:hidden;background:#dfeae9;color:#234644;font-size:18px}
 .person .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .person a.avatar:hover{box-shadow:0 0 0 3px #b9d5d2}
 .person .source-links{margin:18px 0 0;display:grid;gap:6px}
@@ -326,7 +326,13 @@ function card(grid,r){
    avatar.setAttribute('aria-label','Photo source for '+title);
    const img=el(avatar,'img','');
    img.alt='';img.referrerPolicy='no-referrer';img.loading='lazy';
-   img.onerror=()=>{avatar.textContent=initials};
+   img.onerror=()=>{
+    const host=new URL(img.src).hostname;
+    if(host==='thumb.wikimedia.org'||host==='upload.wikimedia.org'){
+     img.onerror=()=>{avatar.textContent=initials};
+     img.src=img.src.replace(host,host==='thumb.wikimedia.org'?'upload.wikimedia.org':'thumb.wikimedia.org');
+    }else avatar.textContent=initials;
+   };
    img.src=portrait.src
   }else el(info,'span',initials,'avatar');
   el(el(info,'div',title,'name'),'div',group,'meta');
