@@ -79,15 +79,16 @@ footer{border-top:1px solid #ddd;margin-top:36px;padding-top:16px}
 @media(max-width:480px){.line button{padding:6px;font-size:12px}.line h2{font-size:17px}}
 .badge{max-width:94%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
 .person{border:1px solid #ddd;border-radius:15px;padding:18px;background:#fafafa}
-.person .info{padding:0 26px 0 0;align-items:center}
-.person .avatar{display:grid;width:64px;height:64px;position:relative;overflow:hidden;background:#dfeae9;color:#234644;font-size:18px}
+.person .info{flex-direction:column;align-items:center;text-align:center;margin:-18px -18px 0;padding:18px 14px 14px;background:#eaf2f1;border-radius:14px 14px 0 0}
+.person .name{font-size:18px;max-width:100%}
+.person .avatar{display:grid;width:min(72%,168px);height:auto;aspect-ratio:1;border-radius:18px;position:relative;overflow:hidden;background:#dfeae9;color:#234644;font-size:42px}
 .person .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .person a.avatar:hover{box-shadow:0 0 0 3px #b9d5d2}
 .person .source-links{margin:18px 0 0;display:grid;gap:6px}
 .person .source-links a{font-size:14px;background:white;padding:8px 12px;border-radius:9px;overflow-wrap:anywhere}
 .person .source-links a:hover{background:#eaf1f7}
 .person .source-links a:after{content:' ↗';float:right;color:#597188}
-.person .star{background:none;color:#555}
+.person .star{background:#ffffffed;color:#555}
 .person .star[aria-pressed=true]{color:#ab6700}
 .entry{display:block;border-top:1px solid #dce2df;padding:10px 0;overflow-wrap:anywhere;font-weight:550}
 .entry:hover{text-decoration:underline}
@@ -105,7 +106,7 @@ dialog .line button{font-size:23px;color:#444;line-height:1}
 #entries .entry:first-child{border:0}
 #entries h3{margin:0;padding:16px 0 8px}
 .person{display:flex;flex-direction:column}
-.person .source-links{display:flex;gap:6px;margin:16px 0;flex-wrap:wrap}
+.person .source-links{display:flex;justify-content:center;gap:6px;margin:16px 0;flex-wrap:wrap}
 .person .source-links:empty{display:none}
 .person .source-links a{font-size:13px;padding:6px 10px}
 .person .more{margin-top:auto;text-align:left;color:#215958;font-weight:600;background:#e7f0ef}
