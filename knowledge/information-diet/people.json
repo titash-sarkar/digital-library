@@ -1,0 +1,1774 @@
+[
+  {
+    "name": "Demis Hassabis",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "X · @demishassabis",
+        "url": "https://x.com/demishassabis"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Demis_Hassabis%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Nobel Prize announcement",
+        "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+      },
+      {
+        "title": "Royal Society profile",
+        "url": "https://royalsociety.org/people/demis-hassabis-13817/"
+      },
+      {
+        "title": "YouTube · Nobel lecture",
+        "url": "https://www.youtube.com/watch?v=YtPaZsasmNA"
+      },
+      {
+        "date": "2026-12-08",
+        "source": "MIT McGovern",
+        "title": "Conversation with Sally Kornbluth",
+        "url": "https://www.youtube.com/watch?v=G7MF3xXwti8"
+      },
+      {
+        "date": "2026-11-05",
+        "source": "Masters of Scale",
+        "title": "AI risks with Reid Hoffman",
+        "url": "https://www.youtube.com/watch?v=x7Z_1miRWB8"
+      },
+      {
+        "date": "2026-10-21",
+        "source": "WSJ Style",
+        "title": "Why DeepMind joined Google",
+        "url": "https://www.youtube.com/watch?v=Ea6ajW5hcCY"
+      },
+      {
+        "date": "2026-09-11",
+        "source": "Royal Society of Arts",
+        "title": "AI and creativity with Hannah Fry",
+        "url": "https://www.youtube.com/watch?v=rDteJAuKiBI"
+      },
+      {
+        "date": "2026-06-02",
+        "source": "Stanford GSB",
+        "title": "A conversation with Demis Hassabis",
+        "url": "https://www.youtube.com/watch?v=DsewHeVbL-0"
+      },
+      {
+        "date": "2026-04-29",
+        "source": "Y Combinator",
+        "title": "Agents, AGI and scientific discovery",
+        "url": "https://www.youtube.com/watch?v=JNyuX1zoOgU"
+      },
+      {
+        "date": "2026-01-24",
+        "source": "CNBC",
+        "title": "Squawk Pod at Davos",
+        "url": "https://www.youtube.com/watch?v=5XqDzEtYnqI"
+      },
+      {
+        "date": "2025-12-16",
+        "source": "Google DeepMind",
+        "title": "The future of intelligence",
+        "url": "https://www.youtube.com/watch?v=PqVbypvxDto"
+      },
+      {
+        "title": "DeepMind interview",
+        "url": "https://deepmind.google/blog/the-podcast-episode-8-demis-hassabis-the-interview/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Demis Hassabis"
+    }
+  },
+  {
+    "name": "Sam Altman",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Blog",
+        "url": "https://blog.samaltman.com/"
+      },
+      {
+        "label": "X · @sama",
+        "url": "https://x.com/sama"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://blog.samaltman.com/posts.atom"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=L_Guz73e6fw"
+      },
+      {
+        "title": "Blog archive",
+        "url": "https://blog.samaltman.com/archive"
+      },
+      {
+        "date": "2026-12-18",
+        "source": "Salesforce",
+        "title": "Proactive AI and OpenAI dots (clip)",
+        "url": "https://www.youtube.com/watch?v=11vWmF2xFSA"
+      },
+      {
+        "date": "2026-12-04",
+        "source": "World Governments Summit",
+        "title": "AI risks and the future of humanity",
+        "url": "https://www.youtube.com/watch?v=pGXhcskAsrM"
+      },
+      {
+        "date": "2026-11-30",
+        "source": "OpenAI",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Sam Altman"
+    }
+  },
+  {
+    "name": "Jeff Dean",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Google blog",
+        "url": "https://blog.google/authors/jeff-dean/"
+      },
+      {
+        "label": "X · @JeffDean",
+        "url": "https://x.com/JeffDean"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Jeff_Dean%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Asian American Scholar Forum",
+        "url": "https://www.youtube.com/watch?v=0kC3xOZChdA"
+      },
+      {
+        "title": "Google Research retrospective",
+        "url": "https://research.google/blog/google-research-looking-back-at-2020-and-forward-to-2021/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Jeff Dean"
+    }
+  },
+  {
+    "name": "Geoffrey Hinton",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "X · @geoffreyhinton",
+        "url": "https://x.com/geoffreyhinton"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Geoffrey_Hinton%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Research",
+        "url": "https://www.cs.toronto.edu/~hinton/"
+      },
+      {
+        "title": "YouTube · Nobel lecture",
+        "url": "https://www.youtube.com/watch?v=XDE9DjpcSdI"
+      },
+      {
+        "title": "Publications",
+        "url": "https://www.cs.toronto.edu/~hinton/pages/publications.html"
+      },
+      {
+        "date": "2026-01-20",
+        "source": "BBC Politics",
+        "title": "The future of AI",
+        "url": "https://www.youtube.com/watch?v=eHSn50wnBRQ"
+      },
+      {
+        "date": "2025-03-14",
+        "source": "Nobel Prize",
+        "title": "Official interview",
+        "url": "https://www.youtube.com/watch?v=66WiF8fXL0k"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Geoffrey Hinton"
+    }
+  },
+  {
+    "name": "Yoshua Bengio",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://yoshuabengio.org/"
+      },
+      {
+        "label": "Blog",
+        "url": "https://yoshuabengio.org/en/blog"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://yoshuabengio.org/feed/"
+      },
+      {
+        "label": "Substack",
+        "url": "https://yoshuabengio.substack.com/feed"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=azOmzumh0vQ"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Yoshua Bengio"
+    }
+  },
+  {
+    "name": "David Silver",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.davidsilver.uk/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22David_Silver%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=uPUEq8d73JI"
+      },
+      {
+        "title": "Perspectives",
+        "url": "https://davidstarsilver.wordpress.com/perspectives/"
+      }
+    ],
+    "portrait": {
+      "image": "https://davidstarsilver.wordpress.com/wp-content/uploads/2026/04/0399.jpg?w=300",
+      "page": "https://www.davidsilver.uk/"
+    }
+  },
+  {
+    "name": "Richard Sutton",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.incompleteideas.net/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Richard_S_Sutton%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Dwarkesh interview",
+        "url": "https://www.dwarkesh.com/p/richard-sutton"
+      },
+      {
+        "title": "Reinforcement Learning · MIT Press",
+        "url": "https://mitpress.mit.edu/9780262039246/reinforcement-learning/"
+      },
+      {
+        "title": "Alberta profile",
+        "url": "https://www.ualberta.ca/en/science/about-us/contours/2025-summer-contours/2025/ais-architect.html"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Richard S. Sutton"
+    }
+  },
+  {
+    "name": "Yann LeCun",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "X · @ylecun",
+        "url": "https://x.com/ylecun"
+      },
+      {
+        "label": "Personal site",
+        "url": "https://yann.lecun.com/"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/yann-lecun"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Yann_LeCun%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "NYU profile",
+        "url": "https://engineering.nyu.edu/faculty/yann-lecun"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=5t1vTLU7s40"
+      },
+      {
+        "title": "Research · dblp",
+        "url": "https://dblp.org/pid/l/YannLeCun.html"
+      },
+      {
+        "date": "2026-11-17",
+        "source": "Futurology",
+        "title": "Intelligence beyond memorization",
+        "url": "https://www.youtube.com/watch?v=HjKRaty1dU4"
+      },
+      {
+        "date": "2026-11-15",
+        "source": "NTU Institute of Advanced Studies",
+        "title": "The human side of AI",
+        "url": "https://www.youtube.com/watch?v=Yw4i4C6T80k"
+      },
+      {
+        "date": "2026-10-01",
+        "source": "La Tribune",
+        "title": "Are world models a game changer?",
+        "url": "https://www.youtube.com/watch?v=8qXfXu2bsE4"
+      },
+      {
+        "date": "2026-07-16",
+        "source": "RAISE Summit",
+        "title": "Fireside chat on AMI Labs",
+        "url": "https://www.youtube.com/watch?v=iDpPFAXmcZc"
+      },
+      {
+        "date": "2026-06-09",
+        "source": "ETH Zurich",
+        "title": "World models and the next AI revolution",
+        "url": "https://www.youtube.com/watch?v=72Xj8k5WQX4"
+      },
+      {
+        "date": "2026-03-02",
+        "source": "Stanford Digital Economy Lab",
+        "title": "Universities and industry in AI",
+        "url": "https://www.youtube.com/watch?v=urHW2RwPaQQ"
+      },
+      {
+        "title": "Meta research archive",
+        "url": "https://ai.meta.com/people/yann-lecun/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Yann LeCun"
+    }
+  },
+  {
+    "name": "Andrej Karpathy",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://karpathy.ai/"
+      },
+      {
+        "label": "Blog",
+        "url": "https://karpathy.github.io/"
+      },
+      {
+        "label": "X · @karpathy",
+        "url": "https://x.com/karpathy"
+      },
+      {
+        "label": "YouTube channel",
+        "url": "https://www.youtube.com/channel/UCXUPKJO5MZQN11PqgIvyuvQ"
+      },
+      {
+        "label": "New blog",
+        "url": "https://karpathy.ai/blog/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://karpathy.github.io/feed.xml"
+      },
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ"
+      },
+      {
+        "label": "Bear Blog",
+        "url": "https://karpathy.bearblog.dev/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=cdiD-9MMpb0"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Andrej Karpathy"
+    }
+  },
+  {
+    "name": "Judea Pearl",
+    "topic": "AI & machine learning",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Judea_Pearl%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "UCLA profile",
+        "url": "https://samueli.ucla.edu/people/judea-pearl/"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=pEBI0vF45ic"
+      },
+      {
+        "title": "Research lab",
+        "url": "https://bayes.cs.ucla.edu/home.htm"
+      },
+      {
+        "title": "Causal Analysis blog",
+        "url": "https://causality.cs.ucla.edu/blog/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Judea Pearl"
+    }
+  },
+  {
+    "name": "Ilya Sutskever",
+    "topic": "AI & machine learning",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Ilya_Sutskever%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Research page",
+        "url": "https://www.cs.utoronto.ca/~ilya/"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=9EN_HoEk3KY"
+      },
+      {
+        "date": "2025-11-25",
+        "source": "Dwarkesh Patel",
+        "title": "From the age of scaling to the age of research",
+        "url": "https://www.dwarkesh.com/p/ilya-sutskever-2"
+      },
+      {
+        "date": "2023-03-27",
+        "source": "Dwarkesh Patel",
+        "title": "Why next-token prediction could surpass human intelligence",
+        "url": "https://www.dwarkesh.com/p/ilya-sutskever"
+      },
+      {
+        "title": "SSI updates",
+        "url": "https://ssi.inc/updates"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Ilya Sutskever"
+    }
+  },
+  {
+    "name": "Andrew Ng",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.andrewng.org/"
+      },
+      {
+        "label": "X · @AndrewYNg",
+        "url": "https://x.com/AndrewYNg"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "The Batch letters",
+        "url": "https://www.deeplearning.ai/the-batch/tag/letters"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=0jspaMLxBig"
+      },
+      {
+        "date": "2026-10-21",
+        "source": "The Economic Times",
+        "title": "Can we control AI?",
+        "url": "https://www.youtube.com/watch?v=bbRKS_jl39g"
+      },
+      {
+        "date": "2026-10-14",
+        "source": "The Economist",
+        "title": "AI and the future of jobs",
+        "url": "https://www.youtube.com/watch?v=J-sMqnzHwI0"
+      },
+      {
+        "date": "2026-05-20",
+        "source": "DeepLearning.AI",
+        "title": "The future of software engineering",
+        "url": "https://www.youtube.com/watch?v=g8um2AEf5ZA"
+      },
+      {
+        "date": "2024-03-26",
+        "source": "Sequoia Capital",
+        "title": "What’s next for agentic workflows",
+        "url": "https://www.youtube.com/watch?v=sal78ACtGTc"
+      },
+      {
+        "title": "Writing",
+        "url": "https://www.andrewng.org/writing"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Andrew Ng"
+    }
+  },
+  {
+    "name": "François Chollet",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://fchollet.com/"
+      },
+      {
+        "label": "X · @fchollet",
+        "url": "https://x.com/fchollet"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/fchollet"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Sparks in the Wind",
+        "url": "https://fchollet.substack.com/feed"
+      },
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Fran%C3%A7ois_Chollet%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=PUAdj3w3wO4"
+      },
+      {
+        "title": "Keras essay",
+        "url": "https://blog.keras.io/the-limitations-of-deep-learning.html"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "François Chollet"
+    }
+  },
+  {
+    "name": "Diogo Almeida (Typesafe AI)",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/diogomda"
+      }
+    ],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "TypeSafe AI",
+        "url": "https://typesafe.ai/team"
+      },
+      {
+        "title": "Databricks speaker profile",
+        "url": "https://www.databricks.com/dataaisummit/speaker/diogo-almeida"
+      },
+      {
+        "title": "TypeSafe AI blog",
+        "url": "https://typesafe.ai/blog"
+      },
+      {
+        "date": "2026-09-21",
+        "source": "Latent Space",
+        "title": "Why I couldn’t build Jev at OpenAI",
+        "url": "https://www.youtube.com/watch?v=cFx9Z3ZXca0"
+      }
+    ],
+    "portrait": {
+      "image": "https://framerusercontent.com/images/XN6JW6NCcucLj5WYWe3233CPsZM.webp",
+      "page": "https://typesafe.ai/team"
+    }
+  },
+  {
+    "name": "Michael Jordan (ML and statistics)",
+    "topic": "AI & machine learning",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Michael_I_Jordan%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Berkeley",
+        "url": "https://people.eecs.berkeley.edu/~jordan/"
+      },
+      {
+        "title": "YouTube · UC Irvine",
+        "url": "https://www.youtube.com/watch?v=cUQ5yYr8JuI"
+      },
+      {
+        "title": "Berkeley publications",
+        "url": "https://www2.eecs.berkeley.edu/Pubs/Faculty/jordan.html"
+      },
+      {
+        "date": "2019-04-25",
+        "source": "Databricks",
+        "title": "Principles for human-centered AI",
+        "url": "https://www.youtube.com/watch?v=KgWndBWmx0Q"
+      }
+    ],
+    "portrait": {
+      "image": "https://people.eecs.berkeley.edu/~jordan/jordan_head_shot.jpg",
+      "page": "https://people.eecs.berkeley.edu/~jordan/"
+    }
+  },
+  {
+    "name": "Simon Willison",
+    "topic": "AI & machine learning",
+    "official": [
+      {
+        "label": "Blog",
+        "url": "https://simonwillison.net/"
+      },
+      {
+        "label": "X · @simonw",
+        "url": "https://x.com/simonw"
+      },
+      {
+        "label": "Newsletter",
+        "url": "https://simonw.substack.com/about"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://simonwillison.net/atom/everything/"
+      },
+      {
+        "label": "Newsletter",
+        "url": "https://simonw.substack.com/feed"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Talks",
+        "url": "https://simonwillison.net/tags/talks/"
+      },
+      {
+        "title": "YouTube · PyCon US",
+        "url": "https://www.youtube.com/watch?v=P1-KQZZarpc"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Simon Willison"
+    }
+  },
+  {
+    "name": "Elon Musk",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "X · @elonmusk",
+        "url": "https://x.com/elonmusk"
+      }
+    ],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Tesla profile",
+        "url": "https://www.tesla.com/elon-musk"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=JN3KPFbWCy8"
+      },
+      {
+        "title": "Tesla · Master Plan, Part Deux",
+        "url": "https://www.tesla.com/master-plan-part-deux"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Elon Musk"
+    }
+  },
+  {
+    "name": "Jensen Huang",
+    "topic": "Technology & business",
+    "official": [],
+    "feeds": [
+      {
+        "label": "NVIDIA articles",
+        "url": "https://blogs.nvidia.com/blog/author/jen-hsun-huang/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "NVIDIA biography",
+        "url": "https://nvidianews.nvidia.com/bios/jensen-huang"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=vif8NQcjVf0"
+      },
+      {
+        "title": "NVIDIA writing",
+        "url": "https://blogs.nvidia.com/blog/author/jen-hsun-huang/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Jensen Huang"
+    }
+  },
+  {
+    "name": "Jack Dorsey",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "X · @jack",
+        "url": "https://x.com/jack"
+      }
+    ],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "TED profile",
+        "url": "https://www.ted.com/speakers/jack_dorsey"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=60KJz1BVTyU"
+      },
+      {
+        "title": "TED interview",
+        "url": "https://www.ted.com/talks/jack_dorsey_how_twitter_needs_to_change"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Jack Dorsey"
+    }
+  },
+  {
+    "name": "Ray Kurzweil",
+    "topic": "Technology & business",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Book site",
+        "url": "https://www.thesingularityisnearer.com/"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=ykY69lSpDdo"
+      },
+      {
+        "title": "How to Create a Mind",
+        "url": "https://howtocreateamind.com/"
+      },
+      {
+        "title": "TED profile",
+        "url": "https://www.ted.com/speakers/ray_kurzweil"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Ray Kurzweil"
+    }
+  },
+  {
+    "name": "Nikesh Arora",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "X · @nikesharora",
+        "url": "https://x.com/nikesharora"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Palo Alto articles",
+        "url": "https://www.paloaltonetworks.com/blog/author/nikesh-arora/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com/about-us/management"
+      },
+      {
+        "title": "YouTube · CNBC-TV18",
+        "url": "https://www.youtube.com/watch?v=HUOdys_fK84"
+      },
+      {
+        "title": "Articles",
+        "url": "https://www.paloaltonetworks.com/blog/author/nikesh-arora/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Nikesh Arora"
+    }
+  },
+  {
+    "name": "Chamath Palihapitiya",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "X · @chamath",
+        "url": "https://x.com/chamath"
+      },
+      {
+        "label": "Newsletter",
+        "url": "https://appear.socialcapital.com/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "All-In · co-host",
+        "url": "https://allinchamathjason.libsyn.com/rss"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Annual letters",
+        "url": "https://www.socialcapital.com/annual-letters"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=kFQUDCgMjRc"
+      },
+      {
+        "title": "All-In profile",
+        "url": "https://allin.com/about/chamath-palihapitiya"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Chamath Palihapitiya"
+    }
+  },
+  {
+    "name": "Vinod Khosla",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "X · @vkhosla",
+        "url": "https://x.com/vkhosla"
+      },
+      {
+        "label": "Medium",
+        "url": "https://medium.com/%40vkhosla"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Medium",
+        "url": "https://medium.com/feed/@vkhosla"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Khosla Ventures",
+        "url": "https://www.khoslaventures.com/team/vinod-khosla"
+      },
+      {
+        "title": "YouTube · Stanford GSB",
+        "url": "https://www.youtube.com/watch?v=HZcXup7p5-8"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Vinod Khosla"
+    }
+  },
+  {
+    "name": "Tyler Cowen (Economics and civilization)",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://tylercowen.com/"
+      },
+      {
+        "label": "X · @tylercowen",
+        "url": "https://x.com/tylercowen"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/marginalrevolution/author/tyler-cowen/feed"
+      },
+      {
+        "label": "Conversations with Tyler",
+        "url": "https://cowenconvos.libsyn.com/rss"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Marginal Revolution",
+        "url": "https://marginalrevolution.com/about"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=7Grseeycor4"
+      },
+      {
+        "title": "Conversations with Tyler",
+        "url": "https://conversationswithtyler.com/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Tyler Cowen"
+    }
+  },
+  {
+    "name": "Naval Ravikant",
+    "topic": "Technology & business",
+    "official": [
+      {
+        "label": "Writing & conversations",
+        "url": "https://nav.al/"
+      },
+      {
+        "label": "X · @naval",
+        "url": "https://x.com/naval"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://nav.al/feed"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Chris Williamson",
+        "url": "https://www.youtube.com/watch?v=KyfUysrNaco"
+      },
+      {
+        "title": "Tim Ferriss interview",
+        "url": "https://tim.blog/2020/10/14/naval/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Naval Ravikant"
+    }
+  },
+  {
+    "name": "Richard Feynman",
+    "topic": "Physics & astronomy",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Caltech lectures",
+        "url": "https://www.feynmanlectures.caltech.edu/"
+      },
+      {
+        "title": "About Feynman",
+        "url": "https://www.feynmanlectures.caltech.edu/I_89.html"
+      },
+      {
+        "title": "Original Caltech recordings",
+        "url": "https://www.feynmanlectures.caltech.edu/recordings.html"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Richard Feynman"
+    }
+  },
+  {
+    "name": "Leonard Susskind",
+    "topic": "Physics & astronomy",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Leonard_Susskind%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Stanford profile",
+        "url": "https://physics.stanford.edu/people/leonard-susskind"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=s78hvV3QLUE"
+      },
+      {
+        "title": "The Theoretical Minimum",
+        "url": "https://theoreticalminimum.com/home"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Leonard Susskind"
+    }
+  },
+  {
+    "name": "Brian Cox",
+    "topic": "Physics & astronomy",
+    "official": [
+      {
+        "label": "X · @ProfBrianCox",
+        "url": "https://x.com/ProfBrianCox"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Infinite Monkey Cage · co-host",
+        "url": "https://podcasts.files.bbci.co.uk/b00snr0w.rss"
+      }
+    ],
+    "entries": [
+      {
+        "title": "BBC · Infinite Monkey Cage",
+        "url": "https://www.bbc.co.uk/programmes/b00snr0w"
+      },
+      {
+        "title": "YouTube · Royal Society",
+        "url": "https://www.youtube.com/watch?v=mzS1nbTmp7Y"
+      },
+      {
+        "title": "TED profile",
+        "url": "https://www.ted.com/speakers/brian_cox"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Brian Cox (physicist)"
+    }
+  },
+  {
+    "name": "Carl Sagan",
+    "topic": "Physics & astronomy",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Library of Congress archive",
+        "url": "https://findingaids.loc.gov/repositories/19/resources/5583"
+      },
+      {
+        "title": "YouTube · Stanford Physics",
+        "url": "https://www.youtube.com/watch?v=Hez5MyKQIMs"
+      },
+      {
+        "title": "Planetary exploration · Part 1",
+        "url": "https://pdxscholar.library.pdx.edu/orspeakers/47/"
+      },
+      {
+        "title": "Planetary exploration · Part 2",
+        "url": "https://pdxscholar.library.pdx.edu/orspeakers/48/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Carl Sagan"
+    }
+  },
+  {
+    "name": "David Deutsch",
+    "topic": "Physics & astronomy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.daviddeutsch.org.uk/"
+      },
+      {
+        "label": "X · @DavidDeutschOxf",
+        "url": "https://x.com/DavidDeutschOxf"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://www.daviddeutsch.org.uk/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Dwarkesh Patel",
+        "url": "https://www.youtube.com/watch?v=EVwjofV5TgU"
+      },
+      {
+        "title": "TED profile",
+        "url": "https://www.ted.com/speakers/david_deutsch"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "David Deutsch"
+    }
+  },
+  {
+    "name": "Sean Carroll",
+    "topic": "Physics & astronomy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.preposterousuniverse.com/"
+      },
+      {
+        "label": "X · @seanmcarroll",
+        "url": "https://x.com/seanmcarroll"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://www.preposterousuniverse.com/blog/feed/"
+      },
+      {
+        "label": "Mindscape",
+        "url": "https://rss.libsyn.com/shows/604590/destinations/5264190.xml"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Mindscape",
+        "url": "https://www.preposterousuniverse.com/podcast/"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=tdv7r2JSokI"
+      },
+      {
+        "title": "Future of Life interview",
+        "url": "https://futureoflife.org/podcast/sean-carroll-on-consciousness-physicalism-and-the-history-of-intellectual-progress/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Sean M. Carroll"
+    }
+  },
+  {
+    "name": "Brian Greene",
+    "topic": "Physics & astronomy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.briangreene.org/"
+      },
+      {
+        "label": "X · @bgreene",
+        "url": "https://x.com/bgreene"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Blog archive",
+        "url": "https://www.briangreene.org/feed/"
+      },
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Brian_Greene%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=98HZanvAJ8Y"
+      },
+      {
+        "title": "Books and writing",
+        "url": "https://www.briangreene.org/books-and-writings/"
+      },
+      {
+        "title": "Interviews and discussions",
+        "url": "https://www.briangreene.org/interviews-and-discussions/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Brian Greene"
+    }
+  },
+  {
+    "name": "Roger Penrose (Physics and Mathematics)",
+    "topic": "Physics & astronomy",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Roger_Penrose%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Oxford talks",
+        "url": "https://www.podcasts.ox.ac.uk/people/roger-penrose"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=orMtwOz6Db0"
+      },
+      {
+        "title": "Oxford books",
+        "url": "https://www.maths.ox.ac.uk/research/faculty-books/authors-p-t/penrose-roger"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Roger Penrose"
+    }
+  },
+  {
+    "name": "Carlo Rovelli (Nature of time)",
+    "topic": "Physics & astronomy",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Carlo_Rovelli%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Research page",
+        "url": "https://www.cpt.univ-mrs.fr/~rovelli/"
+      },
+      {
+        "title": "Royal Institution event",
+        "url": "https://www.rigb.org/whats-on/discourse-physics-and-philosophy-equality-all-things"
+      },
+      {
+        "title": "Research and writing",
+        "url": "https://www.cpt.univ-mrs.fr/~rovelli/rovelli.html"
+      },
+      {
+        "title": "Perimeter Institute profile",
+        "url": "https://perimeterinstitute.ca/news/carlorovelli"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Carlo Rovelli"
+    }
+  },
+  {
+    "name": "Terence Tao",
+    "topic": "Mathematics & computing",
+    "official": [
+      {
+        "label": "Blog",
+        "url": "https://terrytao.wordpress.com/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://terrytao.wordpress.com/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · UCLA",
+        "url": "https://www.youtube.com/watch?v=PtsrAw1LR3E"
+      },
+      {
+        "title": "UCLA bibliography",
+        "url": "https://www.math.ucla.edu/~tao/cv.html"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Terence Tao"
+    }
+  },
+  {
+    "name": "Donald Knuth",
+    "topic": "Mathematics & computing",
+    "official": [],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Donald_E_Knuth%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Stanford",
+        "url": "https://www-cs-faculty.stanford.edu/~knuth/"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=EE1R8FYUJm0"
+      },
+      {
+        "title": "Numberphile interview",
+        "url": "https://www.numberphile.com/podcast/donald-knuth"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Donald Knuth"
+    }
+  },
+  {
+    "name": "Stephen Wolfram",
+    "topic": "Mathematics & computing",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.stephenwolfram.com/"
+      },
+      {
+        "label": "X · @stephen_wolfram",
+        "url": "https://x.com/stephen_wolfram"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Posts",
+        "url": "https://writings.stephenwolfram.com/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Writings",
+        "url": "https://writings.stephenwolfram.com/"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=-t1_ffaFXao"
+      },
+      {
+        "title": "Lex Fridman #89",
+        "url": "https://lexfridman.com/stephen-wolfram"
+      },
+      {
+        "title": "Publications",
+        "url": "https://publications.stephenwolfram.com/"
+      },
+      {
+        "title": "Media archive",
+        "url": "https://www.stephenwolfram.com/media/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Stephen Wolfram"
+    }
+  },
+  {
+    "name": "Alan Turing",
+    "topic": "Mathematics & computing",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Turing Digital Archive",
+        "url": "https://turingarchive.kings.cam.ac.uk/"
+      },
+      {
+        "title": "Biography",
+        "url": "https://www.turing.org.uk/"
+      },
+      {
+        "title": "Bibliography",
+        "url": "https://www.turing.org.uk/sources/biblio.html"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Alan Turing"
+    }
+  },
+  {
+    "name": "John von Neumann",
+    "topic": "Mathematics & computing",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Institute for Advanced Study",
+        "url": "https://www.ias.edu/scholars/john-von-neumann"
+      },
+      {
+        "title": "Library of Congress papers",
+        "url": "https://findingaids.loc.gov/repositories/19/resources/2207"
+      },
+      {
+        "title": "Collected works · IAS",
+        "url": "https://albert.ias.edu/entities/archivalmaterial/90b65e3a-5f54-4437-905e-085002ec2f7a"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "John von Neumann"
+    }
+  },
+  {
+    "name": "Claude Shannon",
+    "topic": "Mathematics & computing",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "MIT biography",
+        "url": "https://news.mit.edu/2001/shannon"
+      },
+      {
+        "title": "1948 paper",
+        "url": "https://web.mit.edu/6.441/spring05/reading/shannon1948.pdf#page=1"
+      },
+      {
+        "title": "Library of Congress papers",
+        "url": "https://findingaids.loc.gov/repositories/19/resources/2035"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Claude Shannon"
+    }
+  },
+  {
+    "name": "Yuval Noah Harari",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.ynharari.com/"
+      },
+      {
+        "label": "X · @harari_yuval",
+        "url": "https://x.com/harari_yuval"
+      },
+      {
+        "label": "YouTube channel",
+        "url": "https://www.youtube.com/channel/UC2m77KGMIKZCD0Kw35-4shQ"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "YouTube",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2m77KGMIKZCD0Kw35-4shQ"
+      },
+      {
+        "label": "Articles",
+        "url": "https://www.ynharari.com/category/articles/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "date": "2026-08-26",
+        "source": "The Economist",
+        "title": "Full interview with Yuval Noah Harari",
+        "url": "https://www.youtube.com/watch?v=FNZhxTtOL-I"
+      },
+      {
+        "title": "Articles",
+        "url": "https://www.ynharari.com/category/articles/"
+      },
+      {
+        "title": "Media",
+        "url": "https://www.ynharari.com/media/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Yuval Noah Harari"
+    }
+  },
+  {
+    "name": "Nick Bostrom",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://nickbostrom.com/"
+      }
+    ],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=rfKiTGj-zeQ"
+      },
+      {
+        "title": "TED profile",
+        "url": "https://www.ted.com/speakers/nick_bostrom"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Nick Bostrom"
+    }
+  },
+  {
+    "name": "Douglas Hofstadter",
+    "topic": "Mind, language & philosophy",
+    "official": [],
+    "feeds": [],
+    "entries": [
+      {
+        "title": "Indiana University",
+        "url": "https://philosophy.indiana.edu/directory/adjunct-faculty/hofstadter-douglas.html"
+      },
+      {
+        "date": "2009-09-10",
+        "source": "Stanford",
+        "title": "Analogy as the core of cognition",
+        "url": "https://www.youtube.com/watch?v=n8m7lFQ3njk"
+      },
+      {
+        "title": "Indiana University profile",
+        "url": "https://luddy.iu.edu/people/hofstadter-douglas.html"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Douglas Hofstadter"
+    }
+  },
+  {
+    "name": "Anil Seth",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.anilseth.com/"
+      },
+      {
+        "label": "X · @anilkseth",
+        "url": "https://x.com/anilkseth"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22Anil_K_Seth%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "TED · Consciousness",
+        "url": "https://www.ted.com/talks/anil_seth_your_brain_hallucinates_your_conscious_reality"
+      },
+      {
+        "title": "News",
+        "url": "https://www.anilseth.com/news/"
+      },
+      {
+        "title": "Research",
+        "url": "https://www.anilseth.com/research/"
+      },
+      {
+        "title": "Interviews",
+        "url": "https://www.anilseth.com/interviews/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Anil Seth"
+    }
+  },
+  {
+    "name": "Steven Pinker",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://stevenpinker.com/"
+      },
+      {
+        "label": "X · @sapinker",
+        "url": "https://x.com/sapinker"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "BBC Think with Pinker archive",
+        "url": "https://podcasts.files.bbci.co.uk/m0011lt1.rss"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=epQxfSp-rdU"
+      },
+      {
+        "title": "Publications",
+        "url": "https://stevenpinker.com/publications"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Steven Pinker"
+    }
+  },
+  {
+    "name": "David Chalmers",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://consc.net/"
+      },
+      {
+        "label": "Blog",
+        "url": "https://consc.net/blog/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "arXiv author match",
+        "url": "https://export.arxiv.org/api/query?search_query=au%3A%22David_J_Chalmers%22&sortBy=submittedDate&sortOrder=descending&max_results=5"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=LW59lMvxmY4"
+      },
+      {
+        "title": "Video conversations",
+        "url": "https://consc.net/video-conversations/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "David Chalmers"
+    }
+  },
+  {
+    "name": "Richard Dawkins",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.richarddawkins.com/"
+      },
+      {
+        "label": "X · @RichardDawkins",
+        "url": "https://x.com/RichardDawkins"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "The Poetry of Reality",
+        "url": "https://richarddawkins.substack.com/feed"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=5f-JlzBuUUU"
+      },
+      {
+        "title": "Podcast",
+        "url": "https://podcast.richarddawkins.com/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Richard Dawkins"
+    }
+  },
+  {
+    "name": "Noam Chomsky",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Writings",
+        "url": "https://chomsky.info/"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Chomsky archive",
+        "url": "https://chomsky.info/feed/"
+      }
+    ],
+    "entries": [
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=cMscNuSUy0I"
+      },
+      {
+        "title": "Audio and video",
+        "url": "https://chomsky.info/audionvideo/"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Noam Chomsky"
+    }
+  },
+  {
+    "name": "Sam Harris",
+    "topic": "Mind, language & philosophy",
+    "official": [
+      {
+        "label": "Personal site",
+        "url": "https://www.samharris.org/"
+      },
+      {
+        "label": "X · @SamHarrisOrg",
+        "url": "https://x.com/SamHarrisOrg"
+      },
+      {
+        "label": "Blog",
+        "url": "https://www.samharris.org/blog"
+      }
+    ],
+    "feeds": [
+      {
+        "label": "Making Sense",
+        "url": "https://wakingup.libsyn.com/rss"
+      }
+    ],
+    "entries": [
+      {
+        "title": "Making Sense",
+        "url": "https://www.samharris.org/podcasts/making-sense-episodes"
+      },
+      {
+        "title": "YouTube · Lex Fridman",
+        "url": "https://www.youtube.com/watch?v=4dC_nRYIDZU"
+      },
+      {
+        "title": "Publications and lectures",
+        "url": "https://www.samharris.org/publications-and-lectures"
+      }
+    ],
+    "portrait": {
+      "wikipedia": "Sam Harris"
+    }
+  }
+]

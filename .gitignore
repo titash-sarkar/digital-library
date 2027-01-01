@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local reports and reproducible exports
+.DS_Store
+/state/blog/*.tmp
+/state/blog/discovery-review.json
+/state/blog/maintenance.json
+/state/blog/maintenance.lock
+/state/blog/people-export.json
+/state/blog/blog/
